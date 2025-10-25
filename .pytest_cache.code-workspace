@@ -1,0 +1,34 @@
+{
+    "folders": [
+		{
+			"path": ".pytest_cache"
+		},
+		{
+			"path": "__pycache__"
+		},
+		{
+			"path": "config"
+		},
+		{
+			"path": "extensions"
+		},
+		{
+			"path": "locators"
+		},
+		{
+			"path": "logs"
+		},
+		{
+			"path": "pages"
+		},
+		{
+			"path": "reports"
+		},
+		{
+			"path": "test_data"
+		},
+		{
+			"path": "utils"
+		}
+	]
+}
